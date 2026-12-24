@@ -1,13 +1,13 @@
 {
   "status": "COLLECTOR_OK",
-  "generated_at": "2026-12-24T14:28:01Z",
-  "run_at": "2026-12-24T14:22:08Z",
-  "last_successful_run": "2026-12-24T14:22:08Z",
+  "generated_at": "2026-12-24T20:21:01Z",
+  "run_at": "2026-12-24T20:15:14Z",
+  "last_successful_run": "2026-12-24T20:15:14Z",
   "consecutive_full_failures": 0,
   "empty_feed_is_not_no_opportunity": true,
   "notes": [],
   "last_run": {
-    "run_at": "2026-12-24T14:22:08Z",
+    "run_at": "2026-12-24T20:15:14Z",
     "subs": {
       "smallbusiness": {
         "status": "ok",
